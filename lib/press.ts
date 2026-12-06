@@ -58,6 +58,8 @@ export const COVERAGE: PressGroup[] = [
       ["LINUX Unplugged", "The S in PHP is for Security", "25 Oct", "https://linuxunplugged.com/690", "linuxunplugged-e4601b", "linuxunplugged"],
       ["Syntax", "Everyone Is Hacking Their TV - Syntax #1050", "26 Oct", "https://syntax.fm/1050", "syntax-67b8c8", "syntax"],
       ["Android Faithful", "Google Voice Finally \"Getting the Message?\" - Android Faithful Episode #177", "18 Nov", "https://www.androidfaithful.com/episode/google-voice-finally-getting-the-message-android-faithful-episode-177", "androidfaithful-ae2f7f", "androidfaithful"],
+      ["How-To Geek", "5 things that were \"hacked\" with custom firmware while you weren’t looking", "28 Nov", "https://www.howtogeek.com/things-hacked-custom-firmware-while-you-werent-looking/", "howtogeek-6d85b5", "howtogeek"],
+      ["BleepingComputer", "Vibe hacking: AI lowers the bar for tinkerers and attackers", "4 Dec", "https://www.bleepingcomputer.com/news/security/vibe-hacking-ai-lowers-the-bar-for-tinkerers-and-attackers/", "bleepingcomputer-31a7f3", "bleepingcomputer"],
     ],
   },
   {
@@ -176,6 +178,10 @@ export const COVERAGE: PressGroup[] = [
       ["Android MT", "Smart TV : couper trois réglages de confidentialité change-t-il quelque chose ?", "31 Oct", "https://android-mt.ouest-france.fr/news/protection/smart-tv-couper-trois-reglages-de-confidentialite-change-t-il-quelque-chose/227856/", "androidmt-82d793", "androidmt"],
       ["Android MT", "Google TV qui rame : changer de lanceur peut la relancer en moins de cinq minutes", "10 Nov", "https://android-mt.ouest-france.fr/tutoriel/google-tv-qui-rame-changer-de-lanceur-peut-la-relancer-en-moins-de-cinq-minutes/229882/", "androidmt-bdd425", "androidmt"],
       ["01net", "Comment accélérer votre TV sous Android en supprimant les pubs et applis inutiles", "14 Nov", "https://www.01net.com/astuces/comment-accelerer-votre-tv-sous-android-en-supprimant-les-pubs-et-applis-inutiles.html", "01net-2f33af", "01net"],
+      ["Frandroid", "« Votre appareil sait déjà le faire » : grâce à l’IA, on peut débloquer les fonctions bridées des appareils photo Sony, Nikon et Panasonic", "26 Nov", "https://www.frandroid.com/produits-android/photo/appareil-photo/3339705_votre-appareil-sait-deja-le-faire-grace-a-lia-des-amateurs-debloquent-les-fonctions-bridees-des-appareils-photo-sony-nikon-et-panasonic", "frandroid-16a91b", "frandroid"],
+      ["JeChange", "Télés qu'une IA peut nettoyer : TCL, Sony, Philips, Xiaomi et Freebox Pop oui ; Samsung et LG non ; Fire TV à moitié", "28 Nov", "https://www.jechange.fr/telecom/internet/news/teles-ia-peut-nettoyer-tcl-sony-philips-xiaomi-freebox-pop-samsung-lg-non-fire-tv", "jechange-3bcb20", "jechange"],
+      ["MacGeneration", "Une suite bureautique sur Atari, une télé Xiaomi sans pub… Jusqu’où ira le vibe coding ?", "30 Nov", "https://www.macg.co/intelligence-artificielle/2026/11/une-suite-bureautique-sur-atari-une-tele-xiaomi-sans-pub-jusquou-ira-le-vibe-coding-312741", "macgeneration-65c58a", "macgeneration"],
+      ["Developpez.com", "Le vibe-coding permet désormais aux consommateurs d'utiliser l'IA pour modifier leurs appareils", "1 Dec", "https://intelligence-artificielle.developpez.com/actu/389655/Le-vibe-coding-permet-desormais-aux-consommateurs-d-utiliser-l-IA-pour-modifier-et-ameliorer-facilement-divers-appareils-electroniques-du-quotidien-allant-des-televiseurs-aux-appareils-photo/", "developpezcom-150e0a", "developpezcom"],
     ],
   },
   {
@@ -200,6 +206,7 @@ export const COVERAGE: PressGroup[] = [
       ["4K Filme", "So einfach und schnell könnte dein Fernseher sein: Dieses KI-Projekt macht es vor", "6 Nov", "https://www.4kfilme.de/so-einfach-und-schnell-koennte-dein-fernseher-sein-dieses-ki-projekt-macht-es-vor", "4kfilme-48bf61", "4kfilme"],
       ["Hardwareluxx", "Smart-TVs ohne Werbung und Tracking: KI-Agenten können Fernseher von Ballast befreien", "20 Oct", "https://www.hardwareluxx.de/index.php/news/consumer-electronics/gadgets/70672-smart-tvs-ohne-werbung-und-tracking-ki-agenten-koennen-fernseher-von-ballast-befreien.html", "hardwareluxx-a1dc42", "hardwareluxx"],
       ["bitpage.de", "CleanYourTV: Android TV Without Ads on the Home Screen", "28 Oct", "https://bitpage.de/en/cleanyourtv-android-tv-remove-ads/", "bitpagede-c091be", "bitpagede"],
+      ["heise online (c't 3003)", "c't 3003 baut Fernseher mit KI-Agent um: Tizen wird zu „Apple TV“", "27 Nov", "https://www.heise.de/news/c-t-3003-baut-Fernseher-mit-KI-Agent-um-Tizen-wird-zu-Apple-TV-11541121.html", "heiseonline-a830c9", "heiseonline"],
     ],
   },
   {
@@ -229,6 +236,8 @@ export const COVERAGE: PressGroup[] = [
       ["AVPasión", "Se desata la fiebre en redes por el 'debloatware' en las Smart TV: mods al gusto y adiós a la publicidad", "19 Oct", "https://www.avpasion.com/debloatware-redes-smart-tv-publicidad-gusto/", "avpasin-c1fd0f", "avpasin"],
       ["AVPasión", "5 apps para limpiar la publicidad y cambiar el launcher en televisores Android TV, WebOS y Tizen", "26 Oct", "https://www.avpasion.com/5-apps-televisores-publicidad-android-webos-tizen/", "avpasin-e2c678", "avpasin"],
       ["Hoy Aragón", "Cómo quitar los anuncios de tu televisor Android con Claude Code: funciona en Xiaomi, TCL o Sony, pero no en Samsung ni LG", "12 Nov", "https://www.hoyaragon.es/innovacion/como-quitar-anuncios-televisor-android-claude-code-funciona-xiaomi-tcl-sony-samsung-ni-lg/20261112110845152359.html", "hoyaragn-d1d133", "hoyaragn"],
+      ["MundoBytes", "Cómo limpiar tu Smart TV del bloatware y la publicidad usando Inteligencia Artificial", "26 Oct", "https://mundobytes.com/como-limpiar-tu-smart-tv-del-bloatware-y-la-publicidad-usando-inteligencia-artificial/", "mundobytes-e3e657", "mundobytes"],
+      ["Tested", "CleanYourTV quita anuncios en Smart TV", "26 Oct", "https://tested.es/noticias/cleanyourtv-quita-anuncios-en-smart-tv-6788/", "tested-d5120a", "tested"],
     ],
   },
   {
@@ -264,6 +273,8 @@ export const COVERAGE: PressGroup[] = [
       ["Typo", "C'è chi sta usando Claude per liberare la propria TV dalla pubblicità", "2 Nov", "https://www.typomedia.co/tecnologia/cleanyourtv-ai-smart-tv-pubblicita-claude-code", "typo-12a1fd", "typo"],
       ["Digitalia", "Il vampiro della RAM", "3 Nov", "https://digitalia.fm/848", "digitalia-e98da8", "digitalia"],
       ["Tom's Hardware Italia", "Smart TV lenta e piena di pubblicità? Ecco come ripulirla usando Claude Code", "9 Nov", "https://www.tomshw.it/business/tv-android-lenta-e-piena-di-pubblicita-la-ripulisci-con-claude-code-ecco-come", "tomshardwareitalia-10dd24", "tomshardwareitalia"],
+      ["Fribby", "CleanYourTV – Uno strumento gratuito per ottimizzare e pulire le interfacce di Android TV e Google TV", "21 Nov", "https://www.fribby.net/cleanyourtv/", "fribby-45493f", "fribby"],
+      ["Tom's Hardware Italia", "L'IA rende la TV più veloce, ma a quale prezzo?", "6 Dec", "https://www.tomshw.it/hardware/lia-puo-velocizzare-la-tua-tv-rischi-di-perdere-gli-aggiornamenti", "tomshardwareitalia-9c9021", "tomshardwareitalia"],
     ],
   },
   {
@@ -335,6 +346,7 @@ export const COVERAGE: PressGroup[] = [
       ["hxos+", "AI «καθαρίζει» τις Smart TVs από διαφημίσεις και tracking: Οι χρήστες παίρνουν τον έλεγχο στα χέρια τους", "23 Oct", "https://hxosplus.gr/vision/ai-smart-tvs/", "hxos-72fd51", "hxos"],
       ["Hacks.gr", "How artificial intelligence helps users change the software on their devices", "22 Nov", "https://en.hacks.gr/pos-i-techniti-noimosyni-voitha-toys-christes-na-allazoyn-to-logismiko-ton-syskeyon-toys/", "hacksgr-395ff5", "hacksgr"],
       ["Digitaltvinfo.gr", "Η τεχνητή νοημοσύνη ανοίγει νέους δρόμους στην τροποποίηση ηλεκτρονικών συσκευών", "23 Nov", "https://digitaltvinfo.gr/eidiseis/tech-news/i-techniti-noimosyni-anoigei-neoys-dromoys-stin-tropopoiisi-ilektronikon-syskeyon/", "digitaltvinfogr-67ca56", "digitaltvinfogr"],
+      ["SecNews", "CleanYourTV: Τεχνητή νοημοσύνη στις τηλεοράσεις, με κίνδυνο βλάβης", "22 Nov", "https://www.secnews.gr/752969/cleanyourtv-vibe-coding-android-tv/", "secnews-a7d2b2", "secnews"],
     ],
   },
   {
@@ -379,6 +391,7 @@ export const COVERAGE: PressGroup[] = [
       ["Estadão (TecMundo)", "Usuários usam vibe coding para 'limpar' Smart TVs e otimizar sistema", "20 Oct", "https://www.estadao.com.br/tecmundo/produto-e-review/usuarios-estao-deixando-suas-smart-tvs-mais-rapidas-com-ia-confira-como-fazer/", "estado-537c70", "estado"],
       ["TecStudio", "Projeto que tira propaganda de TV Android chega à versão 3.0 com suporte a 300 modelos", "26 Oct", "https://www.tecstudio.com.br/tecnologia/projeto-que-tira-propaganda-de-tv-android-chega-a-versao-3-0-com-suporte-a-300-modelos/", "tecstudio-0f8f1a", "tecstudio"],
       ["Estadão (TecMundo)", "Claude teria começado a bloquear tentativas de modificar Smart TVs", "28 Oct", "https://www.estadao.com.br/tecmundo/inteligencia-artificial/claude-agora-bloqueia-tentativas-de-modificar-smart-tvs-alertam-usuarios/", "estado-00396b", "estado"],
+      ["AntiHype", "IA tira anúncios da smart TV pela rede de casa, mas Samsung e LG ainda não suportam", "21 Oct", "https://antihype.com.br/c/ia/agentes-ia-removem-anuncios-smart-tv/", "antihype-cf3680", "antihype"],
     ],
   },
   {
@@ -497,6 +510,11 @@ export const COVERAGE: PressGroup[] = [
       ["IT之家", "“小白一句话让AI爆改电视桌面”疯传，但我有几句实话要说！", "24 Oct", "https://www.sohu.com/a/1092233297_114760", "it-abb1d4", "it"],
       ["NetEase (163.com)", "AI“一键清理”智能电视广告", "28 Oct", "https://www.163.com/dy/article/LAB1BMSA05199NPP.html", "netease-c97d79", "netease"],
       ["Juejin", "这 6 个 GitHub 项目是刚开源，但是 Star 攀升很快的几个。", "30 Oct", "https://juejin.cn/post/7702284306036916224", "juejin-6277ef", "juejin"],
+      ["36Kr Europe (Deutsch)", "Viral gewordene Methode: Mit Claude KI Werbung auf Xiaomi-Fernsehern entfernen – Nutzer beseitigen Missstände intelligenter Hardware", "23 Oct", "https://eu.36kr.com/de/p/4037841110422403", "36kreurope-9755c5", "36kreurope"],
+      ["Tencent Cloud Developer Community", "让电视回归看电视本身，CleanYourTV 去广告、精简系统", "26 Oct", "https://developer.cloud.tencent.com/article/2769122", "tencentclouddevelopercom-d4b297", "tencentclouddevelopercom"],
+      ["新浪 Sina", "网友如何用AI爆改电视？从去广告到开源项目的玩法解析", "22 Nov", "https://k.sina.com.cn/article_7879922989_1d5ae152d06801zrra.html", "sina-240562", "sina"],
+      ["Ifeng Tech", "OpenAI首席科学家呼吁给AI研发设限，黎曼猜想AI证明核验仍在运行｜AI早班车", "23 Nov", "https://tech.ifeng.com/c/8yFqA0UMSbV", "ifengtech-0e1369", "ifengtech"],
+      ["ZDNet China (至顶网)", "AI氛围编程革命正席卷所有智能设备", "25 Nov", "https://www.zhiding.cn/edge-ai/2026/1125/3207198.shtml", "zdnetchina-dcdfdb", "zdnetchina"],
     ],
   },
   {
@@ -575,6 +593,7 @@ export const COVERAGE: PressGroup[] = [
       ["2Sao", "Nở rộ trào lưu dùng AI dọn dẹp quảng cáo và phần mềm rác trên Smart TV", "23 Oct", "https://2sao.vn/no-ro-trao-luu-dung-ai-don-dep-quang-cao-va-phan-mem-rac-tren-smart-tv-5135433.html", "2sao-ffb4a1", "2sao"],
       ["Người Đưa Tin", "Nở rộ trào lưu dùng AI dọn dẹp quảng cáo và phần mềm rác trên Smart TV", "23 Oct", "https://www.nguoiduatin.vn/no-ro-trao-luu-dung-ai-don-dep-quang-cao-va-phan-mem-rac-tren-smart-tv-204262310142002414.htm", "ngiatin-46e020", "ngiatin"],
       ["Sforum (CellphoneS)", "Hướng dẫn xóa quảng cáo trên TV Android chi tiết bằng CleanYourTV", "5 Nov", "https://cellphones.com.vn/sforum/xoa-quang-cao-tren-tv-android", "sforum-4a51e1", "sforum"],
+      ["AnonyViet", "Hướng dẫn cài đặt CleanYourTv xóa quảng cáo tivi Android", "29 Oct", "https://anonyviet.com/huong-dan-cai-dat-cleanyourtv-xoa-quang-cao-tivi-android/", "anonyviet-81f20f", "anonyviet"],
     ],
   },
   {
@@ -604,6 +623,7 @@ export const COVERAGE: PressGroup[] = [
       ["Komputer Świat", "AI pomaga usuwać reklamy ze Smart TV. Własny interfejs coraz popularniejszy", "21 Oct", "https://www.komputerswiat.pl/audio-i-video/telewizory/ai-pomaga-usuwac-reklamy-ze-smart-tv-wlasny-interfejs-coraz-popularniejszy/xjf6v9e", "komputerwiat-0646b5", "komputerwiat"],
       ["AIPORT", "Claude Code czyści smart TV z reklam i bloatware’u. Projekt tv-vibehack zebrał ponad 1300 gwiazdek na GitHubie w kilka dni - AIPORT.pl", "19 Oct", "https://aiport.pl/co-nowego-w-ai/claude-code-czysci-smart-tv-z-reklam-i-bloatwareu-projekt-tv-vibehack-zebral-ponad-1300-gwiazdek-na-githubie-w-kilka-dni/", "aiport-e94388", "aiport"],
       ["Cyfrelo", "AI usuwa reklamy i śledzenie ze smart TV", "20 Oct", "https://cyfrelo.pl/ai-usuwa-reklamy-i-sledzenie-ze-smart-tv/", "cyfrelo-bbe0a7", "cyfrelo"],
+      ["TechFormator", "CleanYourTV robi furorę. Otwarty projekt usuwa reklamy i bloatware ze Smart TV", "28 Oct", "https://techformator.pl/cleanyourtv-robi-furore-otwarty-projekt-usuwa-reklamy-i-bloatware-ze-smart-tv/", "techformator-a593a3", "techformator"],
     ],
   },
   {
@@ -660,6 +680,7 @@ export const COVERAGE: PressGroup[] = [
       ["ShiftDelete.Net", "CleanYourTV 3.0 ile Android TV Hız Canavarı Oluyor", "26 Oct", "https://shiftdelete.net/cleanyourtv-3-0-ile-android-tv-hiz-canavari-oluyor", "shiftdelete-e0ee58", "shiftdelete"],
       ["ShiftDelete.Net (English edition)", "CleanYourTV 3.0 Transforms Android TVs Into Performance Powerhouses", "26 Oct", "https://shiftdelete.net/en/cleanyourtv-3-0-transforms-android-tvs-into-performance-powerhouses-2", "shiftdeletenet-3f4040", "shiftdeletenet"],
       ["Wall Street Turkish", "Yapay Zekaya Bu Kez Ters Görev: Televizyondaki Reklam Fazlalıklarını Kaldır", "20 Oct", "https://wallstreetturkish.com/yapay-zekaya-bu-kez-ters-gorev-televizyondaki-reklam-fazlaliklarini-kaldir-28035", "wallstreetturkish-1078f6", "wallstreetturkish"],
+      ["ShiftDelete.Net", "Vibe hacking siber saldırı eşiğini düşürüyor", "5 Dec", "https://shiftdelete.net/vibe-hacking-nedir-yapay-zeka-siber-saldiri", "shiftdeletenet-092cce", "shiftdeletenet"],
     ],
   },
   {
@@ -749,6 +770,7 @@ export const COVERAGE: PressGroup[] = [
       ["香港01 HK01", "Android TV廣告多好Lag？教你靠AI提速　主畫面秒變Apple TV", "29 Oct", "https://www.hk01.com/%E5%AF%A6%E7%94%A8%E6%95%99%E5%AD%B8/60404790/android-tv%E5%BB%A3%E5%91%8A%E5%A4%9A%E5%A5%BDlag-%E6%95%99%E4%BD%A0%E9%9D%A0ai%E6%8F%90%E9%80%9F-%E4%B8%BB%E7%95%AB%E9%9D%A2%E7%A7%92%E8%AE%8Aapple-tv", "hk01-12472d", "hk01"],
       ["Techapple.com", "CleanYourTV　11 日 4.3 萬星　為 Android TV 剷廣告", "29 Oct", "https://techapple.com/archives/64873", "techapple-d50a23", "techapple"],
       ["HK01", "Android TV廣告多好Lag？教你靠AI提速　主畫面秒變Apple TV", "29 Oct", "https://www.hk01.com/article/60404790", "hk01-c03466", "hk01"],
+      ["ezone.hk", "免費就用得 Android TV、Google TV去廣告及介面升級 支援逾500款電視型號【附教學】", "3 Dec", "https://ezone.hk/article/20122129/%E5%85%8D%E8%B2%BB%E5%B7%A5%E5%85%B7%E5%8A%A9android-tv-google-tv%E5%8E%BB%E5%BB%A3%E5%91%8A%E5%8F%8A%E4%BB%8B%E9%9D%A2%E5%8D%87%E7%B4%9A-%E6%94%AF%E6%8F%B4-%E6%AC%BE%E9%9B%BB%E8%A6%96%E5%9E%8B%E8%99%9F-%E9%99%84%E6%95%99%E5%AD%B8", "ezonehk-9648f5", "ezonehk"],
     ],
   },
   {
@@ -838,6 +860,7 @@ export const COVERAGE: PressGroup[] = [
       ["Techna (تکنا)", "توسعه دهندگان با کلاد، تبلیغات تلویزیون های Android TV و Google TV را حذف میکنند", "22 Oct", "https://techna.news/news-139161.html", "techna-addc6f", "techna"],
       ["Technoc", "انقلاب وایب کدینگ به دنیای گجت‌ها رسید؛ تغییر نرم‌افزار دستگاه‌ها با هوش مصنوعی", "23 Nov", "https://technoc.ir/ai-vibe-coding-hardware-gadgets/", "technoc-45b221", "technoc"],
       ["Techrato", "انقلاب هوش مصنوعی به گجت‌ها رسید؛ حالا می‌توانید تلویزیون و دوربین خود را با چند دستور تغییر دهید!", "23 Nov", "https://techrato.com/619044/ai-vibe-hacking-gadgets-tv-camera-claude-code/", "techrato-8f407f", "techrato"],
+      ["Technoc", "هوش مصنوعی هک کردن دستگاه‌ها را برای همه آسان می‌کند!", "5 Dec", "https://technoc.ir/vibe-hacking-ai-cybersecurity-risks/", "technoc-af9b76", "technoc"],
     ],
   },
   {
@@ -875,6 +898,14 @@ export const COVERAGE: PressGroup[] = [
     country: true,
     items: [
       ["Trn.mk", "Доста од реклами на паметниот телевизор: Бесплатна алатка го менува интерфејсот без „рутирање“", "22 Oct", "https://trn.mk/dosta-od-reklami-na-pametniot-televizor-besplatna-alatka-go-menuva-interfejsot-bez-rutiranje/", "trnmk-4ff2fe", "trnmk"],
+    ],
+  },
+  {
+    group: "Kazakhstan",
+    country: true,
+    items: [
+      ["Портал Реформ", "Пользователи с помощью ИИ убирают рекламу и слежку из «умных» телевизоров", "19 Oct", "https://reformy.kz/polzovateli-s-pomoshchyu-ii-ubirayut-rek/", "site-8df8ed", "site"],
+      ["RealDigital", "ИИ помог владельцам телевизоров убрать рекламу и ненужные приложения", "21 Oct", "https://www.realdigital.kz/ru/ii-pomog-ubrat-reklamu-smart-tv/", "realdigital-d47cea", "realdigital"],
     ],
   },
   {
@@ -955,6 +986,7 @@ export const COVERAGE: PressGroup[] = [
       ["Roland Eisenbrand", "500 Milliarden weg: Google hinkt mit der KI-Vermarktung hinterher", "5 Nov", "https://rolandeisenbrand.substack.com/p/500-milliarden-weg-google-hinkt-mit", "rolandeisenbrand-4b6b84", "rolandeisenbrand"],
       ["Web Reactiva", "Cuánto cuesta que la IA programe sola en un loop infinito", "8 Nov", "https://webreactiva.substack.com/p/cuanto-cuesta-que-la-ia-programe", "webreactiva-3419f0", "webreactiva"],
       ["EdTech Situation Room", "EdTechSR Ep 384: Command Line Superpowers", "19 Nov", "https://edtechsr.substack.com/p/edtechsr-ep-384-command-line-superpowers", "edtechsituationroom-144b94", "edtechsituationroom"],
+      ["AI: Reset to Zero (Michael Parekh)", "‘Deus Ex Machina’ in AI. Nvidia, Jensen, Trump & Vibe Hacks. ARD #212", "23 Nov", "https://michaelparekh.substack.com/p/deus-ex-machina-in-ai-nvidia-jensen", "airesettozero-c4c113", "airesettozero"],
     ],
   },
 ];
