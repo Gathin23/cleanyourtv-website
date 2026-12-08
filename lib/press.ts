@@ -373,7 +373,6 @@ export const COVERAGE: PressGroup[] = [
       ["Mix Vale", "Inteligência artificial desativa anúncios, rastreadores e muda interfaces em smart TVs com sistema Android", "20 Oct", "https://www.mixvale.com.br/2026/10/20/inteligencia-artificial-desativa-anuncios-rastreadores-e-muda-interfaces-em-smart-tvs-com-sistema-android/", "mixvale-02dd0c", "mixvale"],
       ["Agora Litoral", "Usuários burlam sistema de smart TVs com inteligência artificial", "19 Oct", "https://agoralitoral.com.br/2026/10/19/usuarios-burlam-sistema-de-smart-tvs-com-inteligencia-artificial/", "agoralitoral-3e3b9e", "agoralitoral"],
       ["Mix Vale", "Usuários usam o agente de IA Claude Code para limpar Smart TVs", "21 Oct", "https://www.mixvale.com.br/2026/10/21/usuarios-usam-o-agente-de-ia-claude-code-para-limpar-smart-tvs/", "mixvale-93692b", "mixvale"],
-      ["Showmetech", "TV vibecoding: usuários estão usando IA para remover anúncios e apps de suas smart TVs", "20 Oct", "https://www.showmetech.com.br/ia-remover-anuncios-smart-tvs-vibe-coding/", "showmetech-8135ed", "showmetech"],
       ["SpaceMoney", "Usuários recorrem a IA para enxugar smart TVs Android", "20 Oct", "https://www.spacemoney.com.br/tecnologia/ia-smart-tvs-android/", "spacemoney-dfcff0", "spacemoney"],
       ["Boa Informação", "As pessoas estão usando IA para tornar suas smart TVs burras novamente", "19 Oct", "https://boainformacao.com.br/2026/10/as-pessoas-estao-usando-ia-para-tornar-suas-smart-tvs-burras-novamente/", "boainformacao-f6cccc", "boainformacao"],
       ["Tecnoblog", "Usuários recorrem à IA para remover anúncios e mudar interfaces de TVs", "19 Oct", "https://tecnoblog.net/noticias/usuarios-usam-ia-para-remover-anuncios-e-mudar-interfaces-de-tvs/", "tecnoblog-cbb8c1", "tecnoblog"],
@@ -987,6 +986,7 @@ export const COVERAGE: PressGroup[] = [
       ["Web Reactiva", "Cuánto cuesta que la IA programe sola en un loop infinito", "8 Nov", "https://webreactiva.substack.com/p/cuanto-cuesta-que-la-ia-programe", "webreactiva-3419f0", "webreactiva"],
       ["EdTech Situation Room", "EdTechSR Ep 384: Command Line Superpowers", "19 Nov", "https://edtechsr.substack.com/p/edtechsr-ep-384-command-line-superpowers", "edtechsituationroom-144b94", "edtechsituationroom"],
       ["AI: Reset to Zero (Michael Parekh)", "‘Deus Ex Machina’ in AI. Nvidia, Jensen, Trump & Vibe Hacks. ARD #212", "23 Nov", "https://michaelparekh.substack.com/p/deus-ex-machina-in-ai-nvidia-jensen", "airesettozero-c4c113", "airesettozero"],
+      ["Webradar", "How to clean your TV", "", "https://webradar.app/articles/how-to-clean-your-tv/", "webradar-78c759", "webradar"],
     ],
   },
 ];
