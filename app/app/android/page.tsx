@@ -131,8 +131,12 @@ export default function AndroidApp() {
             <strong>No laptop. No coding agent.</strong> <span className="hide-phone">Open the app on your Android phone, tap Start, and</span>
             <span className="and-phone-only">Tap Start, and</span> the ads and bloat are gone in about five minutes.
           </p>
+          <p className="and-quiet">
+            <b>No new release since 3 Nov.</b> For an app that&apos;s still updated, see <Link href="/app">CleanMyTV</Link> (Mac, Windows and
+            Linux) or <a href="https://github.com/man15h/tellyscope">Tellyscope</a> (Android phone).
+          </p>
           <p className="and-owner">
-            A free app made and maintained by <a href={AUTHOR}>udhaykumarbala</a>, separately from CleanYourTV. It uses CleanYourTV&apos;s open TV lists and launcher.
+            A free app made by <a href={AUTHOR}>udhaykumarbala</a>, separately from CleanYourTV. It uses CleanYourTV&apos;s open TV lists and launcher.
           </p>
           <div className="btns">
             <Download />

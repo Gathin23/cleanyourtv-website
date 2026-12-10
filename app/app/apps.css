@@ -111,3 +111,38 @@
     grid-template-columns: minmax(0, 1fr);
   }
 }
+.capps-feat {
+  border-color: var(--green);
+  box-shadow: 0 0 0 1px var(--green) inset;
+}
+.capps-badge {
+  margin: 0;
+  align-self: flex-start;
+  padding: 3px 10px;
+  border-radius: 999px;
+  background: var(--green);
+  color: var(--on-green, #0b0d0c);
+  font-family: var(--f-mono);
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+}
+.capps-quiet-wrap {
+  padding-top: 8px;
+}
+.capps-quiet-lede {
+  margin: 0 0 16px;
+  max-width: 64ch;
+}
+.capps-quiet {
+  background: transparent;
+}
+.capps-quiet .capps-rel {
+  color: var(--dim);
+  border-color: var(--line-2);
+}
+.capps-note {
+  margin: 0;
+  font-size: 15px;
+  color: var(--amber);
+}

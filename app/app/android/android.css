@@ -494,3 +494,14 @@
     font-size: 16px;
   }
 }
+.and-quiet {
+  margin: 0;
+  max-width: 60ch;
+  padding: 12px 16px;
+  border-radius: 10px;
+  background: var(--amber);
+  color: var(--on-amber);
+}
+.and-quiet a {
+  color: inherit;
+}
