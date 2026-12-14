@@ -2,3 +2,6 @@
 # /not-android was first published as /privacy; a 301 keeps deep links like #samsung-2024.
 /privacy /not-android 301
 /privacy/ /not-android 301
+# /story: the short link for the write-up of the first eight weeks (14 Dec 2026), on Gathin's blog. Change the target here if it moves.
+/story https://itsgathin.com/blog/cleanyourtv-the-linux-of-smart-tvs 301
+/story/ https://itsgathin.com/blog/cleanyourtv-the-linux-of-smart-tvs 301

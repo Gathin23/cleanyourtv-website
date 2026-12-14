@@ -117,6 +117,7 @@ export default async function Press() {
           <ul className="plain phx-links">
             <li><a href="#articles">Read the articles ↓</a></li>
             <li><a href="#press-kit">Press kit ↓</a></li>
+            <li><a href="/story">How it started: the full story →</a></li>
           </ul>
         </div>
         <div className="phx-tv" role="group" aria-label="Coverage in numbers">

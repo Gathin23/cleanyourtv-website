@@ -122,7 +122,21 @@ export default async function Page() {
             </span>
           </span>
         </Link>
-      ) : null}
+      ) : (
+        // The write-up of the first eight weeks, on Gathin's blog. /story is a 301 in public/_redirects, so a plain <a> (a full page load), not <Link>.
+        <a href="/story" className="hbar" aria-label="Read the story behind CleanYourTV">
+          <span className="wrap hbar-in">
+            <span className="hbar-new ch">New</span>
+            <span className="hbar-text">
+              <span className="hide-phone">The story behind CleanYourTV: from my parents&apos; TV to 64,500 stars in eight weeks.</span>
+              <span className="hbar-short">The story behind CleanYourTV 📖</span>
+            </span>
+            <span className="hbar-go">
+              <span className="hide-phone">Read it</span> →
+            </span>
+          </span>
+        </a>
+      )}
 
       {HALLOWEEN && <Garland />}
 
