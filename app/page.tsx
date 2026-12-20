@@ -8,6 +8,7 @@ import { Countdown, Lights, Terminal } from "@/components/HwClient";
 import { Fog, Garland } from "@/components/HwDecor";
 import { loadFacts, loadSiteData } from "@/lib/data";
 import { DIWALI } from "@/lib/diwali";
+import { HOLIDAY } from "@/lib/holiday";
 import { HALLOWEEN } from "@/lib/halloween";
 import { GH } from "@/lib/parse";
 import { COVERAGE_COUNTRIES, COVERAGE_TOTAL } from "@/lib/press";
@@ -33,6 +34,14 @@ const HW_OG = {
   alt: "CleanYourTV, Halloween edition. Your TV, minus the ads. The spooky logo with a pumpkin for the o, the headline, drips and bats, and a TV showing a haunted-house wallpaper with bats flying across Home.",
 };
 
+// Holidays: the share image is the Christmas theme (public/hd/og-holidays.jpg, 1200x630) while lib/holiday.ts is on.
+const HD_OG = {
+  url: `${SITE}/hd/og-holidays.jpg`,
+  width: 1200,
+  height: 630,
+  alt: "Christmas on your TV. CleanYourTV's free Christmas theme: Home over a drawing of Santa's sleigh crossing a snowy night.",
+};
+
 // Diwali: the share image is the Diwali card (public/dw/og-home.jpg, 1200x630) while lib/diwali.ts is on.
 const DW_OG = {
   url: `${SITE}/dw/og-home.jpg`,
@@ -41,7 +50,7 @@ const DW_OG = {
   alt: "Diwali on your TV. CleanYourTV's free Diwali theme: a TV showing Home over Diwali fireworks above a city, with Happy Diwali above the clock.",
 };
 
-export const metadata = pageMeta("/", "CleanYourTV: remove ads and bloat from Android TV and Google TV", description, HALLOWEEN ? { image: HW_OG } : DIWALI ? { image: DW_OG } : {});
+export const metadata = pageMeta("/", "CleanYourTV: remove ads and bloat from Android TV and Google TV", description, HALLOWEEN ? { image: HW_OG } : DIWALI ? { image: DW_OG } : HOLIDAY ? { image: HD_OG } : {});
 
 const WORDS = ["", "One", "Two", "Three", "Four", "Five", "Six", "Seven", "Eight", "Nine", "Ten"];
 
@@ -116,6 +125,19 @@ export default async function Page() {
             <span className="hbar-text">
               <span className="hide-phone">Diwali on your TV: diyas, rangoli and fireworks for Home, free.</span>
               <span className="hbar-short">Diwali on your TV 🪔</span>
+            </span>
+            <span className="hbar-go">
+              <span className="hide-phone">Get the theme</span> →
+            </span>
+          </span>
+        </Link>
+      ) : HOLIDAY ? (
+        <Link href="/holidays" className="hbar" aria-label="See the Christmas and New Year themes">
+          <span className="wrap hbar-in">
+            <span className="hbar-new ch">New</span>
+            <span className="hbar-text">
+              <span className="hide-phone">Christmas on your TV: fairy lights that follow your Wi-Fi, a tree for Settings and snow on Home.</span>
+              <span className="hbar-short">Christmas on your TV 🎄</span>
             </span>
             <span className="hbar-go">
               <span className="hide-phone">Get the theme</span> →
