@@ -17,7 +17,7 @@ export const metadata = pageMeta("/holidays", `${title} · CleanYourTV`, descrip
     url: `${SITE}/hd/og-holidays.jpg`,
     width: 1200,
     height: 630,
-    alt: "The CleanYourTV Christmas theme: Home over a drawing of Santa's sleigh crossing a snowy night, with a cabin and fir trees in string lights.",
+    alt: "The CleanYourTV Christmas theme: Home over fir trees in lights by a snowy house at dusk, with Merry Christmas above the clock and fairy lights, a bell and a tree for the buttons.",
   },
 });
 
@@ -33,13 +33,14 @@ const FEATURES: [string, string, string][] = [
 
 // [n, caption, author and licence, Commons file or null] from the themes' wallpapers/captions.txt and CREDITS.md
 const XMAS: [number, string, string, string | null][] = [
-  [1, "Sleigh over a snowy night", "CleanYourTV, CC0", null],
-  [2, "A fireplace at Christmas", "Issagm, CC BY 3.0", "Christmas_Fireplace.jpg"],
-  [3, "Under the tree", "Alhill42, CC BY-SA 4.0", "Christmas_Tree_and_Presents.jpg"],
+  [1, "Lit trees at dusk, Quebec City", "Wilfredo Rodríguez (Wilfredor), CC BY-SA 4.0", "Maison_Maizerets_with_lit_Christmas_trees_at_dusk,_Quebec_City.jpg"],
+  [2, "Under the tree", "Alhill42, CC BY-SA 4.0", "Christmas_Tree_and_Presents.jpg"],
+  [3, "Two gold baubles", "Dietmar Rabich, CC BY-SA 4.0", "Weihnachtsbaumkugeln_--_2021_--_9190.jpg"],
   [4, "Christmas market in the snow, Tallinn", "jonathan exon, CC BY-SA 3.0", "Tallinn_Christmas_Market_at_night_in_snow_-_panoramio.jpg"],
-  [5, "A house in lights, Buffalo", "Andre Carrotflower, CC BY-SA 4.0", "Christmas_decorations_on_Burke_Drive,_Buffalo,_New_York_-_20221220.jpg"],
-  [6, "An Advent wreath of candles, Bonfeld", "Roman Eisele, CC BY-SA 4.0", "Bad_Rappenau_-_Bonfeld_-_Wichern-Adventskranz_Herbststra%C3%9Fe_2017-12-15_(AdobeRGB).jpg"],
-  [7, "A snowy December evening, Helsinki", "JIP, CC BY-SA 4.0", "Mannerheimintie_on_a_snowy_December_evening.jpg"],
+  [5, "Schwäbisch Hall in winter", "Petar Milošević, CC BY-SA 4.0", "Schw%C3%A4bisch_Hall_in_winter.jpg"],
+  [6, "A red ribbon on the fir, Dülmen", "Dietmar Rabich, CC BY-SA 4.0", "D%C3%BClmen,_K%C3%B6nigsplatz,_Weihnachtsschmuck_--_2022_--_9531.jpg"],
+  [7, "The Striezelmarkt tree, Dresden", "Dietmar Rabich, CC BY-SA 4.0", "Dresden,_Striezelmarkt_--_2023_--_9306.jpg"],
+  [8, "A house in lights, Buffalo", "Andre Carrotflower, CC BY-SA 4.0", "Christmas_decorations_on_Burke_Drive,_Buffalo,_New_York_-_20221220.jpg"],
 ];
 const NEWYEAR: [number, string, string, string | null][] = [
   [1, "New Year fireworks, Melbourne", "Chris Phutully, CC BY 2.0", "Melbourne_New_Year_2014_(11726618003).jpg"],
@@ -95,17 +96,17 @@ export default function Holidays() {
           </h1>
           <p className="lede hd-lede">Fairy lights that follow your Wi-Fi, a tree for Settings and snow on Home. Free, one command on, one command off.</p>
         </div>
-        {/* The page's largest picture, so it loads first: no lazy loading, explicit size, two widths. */}
+        {/* The page's largest picture, so it loads first: no lazy loading, explicit size, three widths. */}
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img
           className="hd-shot"
           src="/hd/home-christmas-1280.webp"
-          srcSet="/hd/home-christmas-640.webp 640w, /hd/home-christmas-1280.webp 1280w"
+          srcSet="/hd/home-christmas-640.webp 640w, /hd/home-christmas-1280.webp 1280w, /hd/home-christmas-1920.webp 1920w"
           sizes="(min-width: 1040px) 572px, calc(100vw - 48px)"
           width={1280}
           height={720}
           fetchPriority="high"
-          alt="Home with the Christmas theme: a drawing of Santa's sleigh and reindeer crossing a snowy night past the moon, a lit cabin and fir trees in string lights, the clock in the top left and the dock of apps at the bottom"
+          alt="Home with the Christmas theme: fir trees in string lights beside a snow-covered house at dusk in Quebec City, Merry Christmas above the clock, the bell, fairy lights and tree buttons in the top right and the dock of apps at the bottom"
         />
       </section>
 
@@ -114,9 +115,9 @@ export default function Holidays() {
         <ul className="hd-themes plain">
           <li className="hd-theme">
             {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img src="/hd/skin-christmas.webp" width={960} height={540} alt="The Christmas skin's buttons: a gold bell for Inputs, a string of red, gold, green and blue fairy lights for Wi-Fi and a Christmas tree for Settings, under Merry Christmas" loading="lazy" decoding="async" />
+            <img src="/hd/skin-christmas.webp" width={960} height={540} alt="The Christmas skin's buttons: a gold bell for Inputs, a string of red, gold, green and blue fairy lights for Wi-Fi and a Christmas tree for Settings, under Merry Christmas, over lit trees at dusk" loading="lazy" decoding="async" />
             <h3>Christmas</h3>
-            <p>Coloured fairy lights, a Christmas tree, snowfall and seven pictures, from Santa&rsquo;s sleigh to a Tallinn market. On until 7 January.</p>
+            <p>Coloured fairy lights, a Christmas tree, snowfall and eight photos, from Quebec City in snow to Dresden&rsquo;s Striezelmarkt. On until 7 January.</p>
             <div className="hd-code-box">
               <div className="hd-code-bar">
                 <span>macOS / Linux</span>
@@ -202,7 +203,7 @@ export default function Holidays() {
         <h3 className="hd-h3">New Year</h3>
         <Walls list={NEWYEAR} prefix="n" />
         <p className="hd-p">
-          The sleigh is drawn for CleanYourTV and free to use (CC0). The photos are from Wikimedia Commons, each under its own licence (not the
+          The photos are from Wikimedia Commons, each under its own licence (not the
           repository&rsquo;s MIT), cropped to 16:9 and darkened behind the clock and the dock. Thank you to @giorgiabosello, whose Christmas skin first put a
           tree and snow on this Home screen. Merry Christmas and Happy New Year!
         </p>

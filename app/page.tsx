@@ -39,7 +39,7 @@ const HD_OG = {
   url: `${SITE}/hd/og-holidays.jpg`,
   width: 1200,
   height: 630,
-  alt: "Christmas on your TV. CleanYourTV's free Christmas theme: Home over a drawing of Santa's sleigh crossing a snowy night.",
+  alt: "Christmas on your TV. CleanYourTV's free Christmas theme: Home over fir trees in lights by a snowy house at dusk, with Merry Christmas above the clock.",
 };
 
 // Diwali: the share image is the Diwali card (public/dw/og-home.jpg, 1200x630) while lib/diwali.ts is on.
