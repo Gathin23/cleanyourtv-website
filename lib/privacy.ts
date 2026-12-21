@@ -551,7 +551,12 @@ export const BRANDS: Brand[] = [
         does: "Turns off the personalised ads, recommendations and automatic picture and sound that come with it.",
         variants: [
           { label: "If Settings has Advanced Settings", crumbs: ["Settings", "Advanced Settings", "Enhanced Viewing Settings"] },
-          { label: "If it’s under System (VIDAA U9)", for: ["u9"], crumbs: ["Settings", "System", "Advanced Settings", "Enhanced Viewing Settings"] },
+          {
+            label: "If it’s under System (VIDAA U9)",
+            for: ["u9"],
+            crumbs: ["Settings", "System", "Advanced Settings", "Enhanced Viewing Settings"],
+            note: "On some U9 sets, including the reported 50A7KAU, System has no Advanced Settings entry. Try the direct Settings path above if it exists. If neither path exists, skip this step; a missing menu does not confirm that these options are off.",
+          },
         ],
         items: [
           { name: "Enable Personalized Ads", to: "off" },
@@ -563,6 +568,7 @@ export const BRANDS: Brand[] = [
         sources: [
           ["Pocket-lint, Sep 2026", "https://www.pocket-lint.com/how-to-disable-acr-on-a-hisense-tv/"],
           ["V: Enhanced Viewing notice", "https://v-home.com/enhanced-viewing-service-privacy-notice-us/"],
+          ["VIDAA U9 50A7KAU field report (#3120)", "https://github.com/Gathin23/cleanyourtv/issues/3120"],
         ],
         checks: [{ model: "N1213 (VIDAA U6)", by: "CarlWarnett", issue: 3698 }],
       },
