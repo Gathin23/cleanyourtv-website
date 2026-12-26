@@ -12,6 +12,7 @@ export const COVERAGE: PressGroup[] = [
     group: "United States",
     country: true,
     items: [
+      ["Bloomberg", "ChatGPT, Claude Make DIY AI Agents a Useful Hobby", "23 Dec", "https://www.bloomberg.com/news/newsletters/2026-12-23/chatgpt-claude-make-diy-ai-agents-a-useful-hobby", "bloomberg-abe60e", "bloomberg"],
       ["The Verge", "The vibe-coding revolution is coming to all the gadgets", "22 Nov", "https://www.theverge.com/column/1039139/vibe-coding-gadgets-tv-camera", "theverge-564b80", "theverge"],
       ["TechCrunch", "People are using AI to make their smart TVs dumb again", "19 Oct", "https://techcrunch.com/2026/10/19/people-are-using-ai-to-make-their-smart-tvs-dumb-again/", "techcrunch-f93d80", "techcrunch"],
       ["Mashable", "Smart TV owners have found a new use for AI: Removing home-screen clutter", "19 Oct", "https://mashable.com/tech/smart-tv-ads-claude-code-ai-cleanup", "mashable-e55056", "mashable"],
